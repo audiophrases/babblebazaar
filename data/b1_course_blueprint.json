@@ -1,0 +1,778 @@
+{
+  "title": "Babble Bazaar B1-path production curriculum blueprint",
+  "honest_target": "B1-style listening comprehension in familiar situations; not full CEFR certification without external reading/writing/speaking assessment",
+  "total_days": 36,
+  "estimated_minimum_clip_count_for_full_course": 2500,
+  "estimated_minimum_visual_referents": 700,
+  "days": [
+    {
+      "day": 1,
+      "chapter": "First Market",
+      "cefr_band": "A0/A1",
+      "focus": "nouns, one-step requests",
+      "new_language_target_count": 8,
+      "review_ratio": 0.6,
+      "new_ratio": 0.25,
+      "challenge_ratio": 0.15,
+      "scenario_family": "shop counter",
+      "sample_spoken_orders": [
+        "Apple, please."
+      ],
+      "mastery_gate": [
+        "first_try_accuracy",
+        "replay_count",
+        "response_time"
+      ]
+    },
+    {
+      "day": 2,
+      "chapter": "First Market",
+      "cefr_band": "A0/A1",
+      "focus": "nouns, one-step requests",
+      "new_language_target_count": 8,
+      "review_ratio": 0.6,
+      "new_ratio": 0.25,
+      "challenge_ratio": 0.15,
+      "scenario_family": "shop counter",
+      "sample_spoken_orders": [
+        "Apple, please.",
+        "I want bread."
+      ],
+      "mastery_gate": [
+        "first_try_accuracy",
+        "replay_count",
+        "response_time"
+      ]
+    },
+    {
+      "day": 3,
+      "chapter": "First Market",
+      "cefr_band": "A0/A1",
+      "focus": "nouns, one-step requests",
+      "new_language_target_count": 8,
+      "review_ratio": 0.6,
+      "new_ratio": 0.25,
+      "challenge_ratio": 0.15,
+      "scenario_family": "shop counter",
+      "sample_spoken_orders": [
+        "Apple, please.",
+        "I want bread.",
+        "Give me a carrot."
+      ],
+      "mastery_gate": [
+        "first_try_accuracy",
+        "replay_count",
+        "response_time"
+      ]
+    },
+    {
+      "day": 4,
+      "chapter": "First Market",
+      "cefr_band": "A0/A1",
+      "focus": "nouns, one-step requests",
+      "new_language_target_count": 8,
+      "review_ratio": 0.6,
+      "new_ratio": 0.25,
+      "challenge_ratio": 0.15,
+      "scenario_family": "shop counter",
+      "sample_spoken_orders": [
+        "I want bread.",
+        "Give me a carrot.",
+        "A cup, please."
+      ],
+      "mastery_gate": [
+        "first_try_accuracy",
+        "replay_count",
+        "response_time"
+      ]
+    },
+    {
+      "day": 5,
+      "chapter": "First Market",
+      "cefr_band": "A0/A1",
+      "focus": "nouns, one-step requests",
+      "new_language_target_count": 8,
+      "review_ratio": 0.6,
+      "new_ratio": 0.25,
+      "challenge_ratio": 0.15,
+      "scenario_family": "shop counter",
+      "sample_spoken_orders": [
+        "Give me a carrot.",
+        "A cup, please.",
+        "Apple and banana, please."
+      ],
+      "mastery_gate": [
+        "first_try_accuracy",
+        "replay_count",
+        "response_time"
+      ]
+    },
+    {
+      "day": 6,
+      "chapter": "First Market",
+      "cefr_band": "A0/A1",
+      "focus": "nouns, one-step requests",
+      "new_language_target_count": 8,
+      "review_ratio": 0.6,
+      "new_ratio": 0.25,
+      "challenge_ratio": 0.15,
+      "scenario_family": "shop counter",
+      "sample_spoken_orders": [
+        "A cup, please.",
+        "Apple and banana, please.",
+        "Bread and cheese, please."
+      ],
+      "mastery_gate": [
+        "first_try_accuracy",
+        "replay_count",
+        "response_time"
+      ]
+    },
+    {
+      "day": 7,
+      "chapter": "Colorful Details",
+      "cefr_band": "A1",
+      "focus": "adjectives, color, size, state",
+      "new_language_target_count": 12,
+      "review_ratio": 0.6,
+      "new_ratio": 0.25,
+      "challenge_ratio": 0.15,
+      "scenario_family": "stockroom",
+      "sample_spoken_orders": [
+        "A red apple, please."
+      ],
+      "mastery_gate": [
+        "first_try_accuracy",
+        "replay_count",
+        "response_time"
+      ]
+    },
+    {
+      "day": 8,
+      "chapter": "Colorful Details",
+      "cefr_band": "A1",
+      "focus": "adjectives, color, size, state",
+      "new_language_target_count": 12,
+      "review_ratio": 0.6,
+      "new_ratio": 0.25,
+      "challenge_ratio": 0.15,
+      "scenario_family": "stockroom",
+      "sample_spoken_orders": [
+        "A red apple, please.",
+        "The yellow banana."
+      ],
+      "mastery_gate": [
+        "first_try_accuracy",
+        "replay_count",
+        "response_time"
+      ]
+    },
+    {
+      "day": 9,
+      "chapter": "Colorful Details",
+      "cefr_band": "A1",
+      "focus": "adjectives, color, size, state",
+      "new_language_target_count": 12,
+      "review_ratio": 0.6,
+      "new_ratio": 0.25,
+      "challenge_ratio": 0.15,
+      "scenario_family": "stockroom",
+      "sample_spoken_orders": [
+        "A red apple, please.",
+        "The yellow banana.",
+        "A white plate, please."
+      ],
+      "mastery_gate": [
+        "first_try_accuracy",
+        "replay_count",
+        "response_time"
+      ]
+    },
+    {
+      "day": 10,
+      "chapter": "Colorful Details",
+      "cefr_band": "A1",
+      "focus": "adjectives, color, size, state",
+      "new_language_target_count": 12,
+      "review_ratio": 0.6,
+      "new_ratio": 0.25,
+      "challenge_ratio": 0.15,
+      "scenario_family": "stockroom",
+      "sample_spoken_orders": [
+        "The yellow banana.",
+        "A white plate, please.",
+        "Fresh bread, please."
+      ],
+      "mastery_gate": [
+        "first_try_accuracy",
+        "replay_count",
+        "response_time"
+      ]
+    },
+    {
+      "day": 11,
+      "chapter": "Colorful Details",
+      "cefr_band": "A1",
+      "focus": "adjectives, color, size, state",
+      "new_language_target_count": 12,
+      "review_ratio": 0.6,
+      "new_ratio": 0.25,
+      "challenge_ratio": 0.15,
+      "scenario_family": "stockroom",
+      "sample_spoken_orders": [
+        "A white plate, please.",
+        "Fresh bread, please.",
+        "Cold milk, please."
+      ],
+      "mastery_gate": [
+        "first_try_accuracy",
+        "replay_count",
+        "response_time"
+      ]
+    },
+    {
+      "day": 12,
+      "chapter": "Colorful Details",
+      "cefr_band": "A1",
+      "focus": "adjectives, color, size, state",
+      "new_language_target_count": 12,
+      "review_ratio": 0.6,
+      "new_ratio": 0.25,
+      "challenge_ratio": 0.15,
+      "scenario_family": "stockroom",
+      "sample_spoken_orders": [
+        "Fresh bread, please.",
+        "Cold milk, please.",
+        "The small cup, please."
+      ],
+      "mastery_gate": [
+        "first_try_accuracy",
+        "replay_count",
+        "response_time"
+      ]
+    },
+    {
+      "day": 13,
+      "chapter": "Numbers and Quantities",
+      "cefr_band": "A1/A2",
+      "focus": "numbers, plurals, containers",
+      "new_language_target_count": 16,
+      "review_ratio": 0.6,
+      "new_ratio": 0.25,
+      "challenge_ratio": 0.15,
+      "scenario_family": "market/bakery",
+      "sample_spoken_orders": [
+        "Two apples, please."
+      ],
+      "mastery_gate": [
+        "first_try_accuracy",
+        "replay_count",
+        "response_time"
+      ]
+    },
+    {
+      "day": 14,
+      "chapter": "Numbers and Quantities",
+      "cefr_band": "A1/A2",
+      "focus": "numbers, plurals, containers",
+      "new_language_target_count": 16,
+      "review_ratio": 0.6,
+      "new_ratio": 0.25,
+      "challenge_ratio": 0.15,
+      "scenario_family": "market/bakery",
+      "sample_spoken_orders": [
+        "Two apples, please.",
+        "Three carrots, please."
+      ],
+      "mastery_gate": [
+        "first_try_accuracy",
+        "replay_count",
+        "response_time"
+      ]
+    },
+    {
+      "day": 15,
+      "chapter": "Numbers and Quantities",
+      "cefr_band": "A1/A2",
+      "focus": "numbers, plurals, containers",
+      "new_language_target_count": 16,
+      "review_ratio": 0.6,
+      "new_ratio": 0.25,
+      "challenge_ratio": 0.15,
+      "scenario_family": "market/bakery",
+      "sample_spoken_orders": [
+        "Two apples, please.",
+        "Three carrots, please.",
+        "Put two apples in the basket."
+      ],
+      "mastery_gate": [
+        "first_try_accuracy",
+        "replay_count",
+        "response_time"
+      ]
+    },
+    {
+      "day": 16,
+      "chapter": "Numbers and Quantities",
+      "cefr_band": "A1/A2",
+      "focus": "numbers, plurals, containers",
+      "new_language_target_count": 16,
+      "review_ratio": 0.6,
+      "new_ratio": 0.25,
+      "challenge_ratio": 0.15,
+      "scenario_family": "market/bakery",
+      "sample_spoken_orders": [
+        "Three carrots, please.",
+        "Put two apples in the basket.",
+        "One more banana."
+      ],
+      "mastery_gate": [
+        "first_try_accuracy",
+        "replay_count",
+        "response_time"
+      ]
+    },
+    {
+      "day": 17,
+      "chapter": "Numbers and Quantities",
+      "cefr_band": "A1/A2",
+      "focus": "numbers, plurals, containers",
+      "new_language_target_count": 16,
+      "review_ratio": 0.6,
+      "new_ratio": 0.25,
+      "challenge_ratio": 0.15,
+      "scenario_family": "market/bakery",
+      "sample_spoken_orders": [
+        "Put two apples in the basket.",
+        "One more banana.",
+        "All the bread."
+      ],
+      "mastery_gate": [
+        "first_try_accuracy",
+        "replay_count",
+        "response_time"
+      ]
+    },
+    {
+      "day": 18,
+      "chapter": "Numbers and Quantities",
+      "cefr_band": "A1/A2",
+      "focus": "numbers, plurals, containers",
+      "new_language_target_count": 16,
+      "review_ratio": 0.6,
+      "new_ratio": 0.25,
+      "challenge_ratio": 0.15,
+      "scenario_family": "market/bakery",
+      "sample_spoken_orders": [
+        "One more banana.",
+        "All the bread.",
+        "Two slices of bread."
+      ],
+      "mastery_gate": [
+        "first_try_accuracy",
+        "replay_count",
+        "response_time"
+      ]
+    },
+    {
+      "day": 19,
+      "chapter": "Where Is It?",
+      "cefr_band": "A2",
+      "focus": "prepositions and spatial comprehension",
+      "new_language_target_count": 20,
+      "review_ratio": 0.6,
+      "new_ratio": 0.25,
+      "challenge_ratio": 0.15,
+      "scenario_family": "home cooking",
+      "sample_spoken_orders": [
+        "Put the apple in the basket."
+      ],
+      "mastery_gate": [
+        "first_try_accuracy",
+        "replay_count",
+        "response_time",
+        "delayed_retention"
+      ]
+    },
+    {
+      "day": 20,
+      "chapter": "Where Is It?",
+      "cefr_band": "A2",
+      "focus": "prepositions and spatial comprehension",
+      "new_language_target_count": 20,
+      "review_ratio": 0.6,
+      "new_ratio": 0.25,
+      "challenge_ratio": 0.15,
+      "scenario_family": "home cooking",
+      "sample_spoken_orders": [
+        "Put the apple in the basket.",
+        "The cup is under the bowl."
+      ],
+      "mastery_gate": [
+        "first_try_accuracy",
+        "replay_count",
+        "response_time",
+        "delayed_retention"
+      ]
+    },
+    {
+      "day": 21,
+      "chapter": "Where Is It?",
+      "cefr_band": "A2",
+      "focus": "prepositions and spatial comprehension",
+      "new_language_target_count": 20,
+      "review_ratio": 0.6,
+      "new_ratio": 0.25,
+      "challenge_ratio": 0.15,
+      "scenario_family": "home cooking",
+      "sample_spoken_orders": [
+        "Put the apple in the basket.",
+        "The cup is under the bowl.",
+        "Put the banana next to the apple."
+      ],
+      "mastery_gate": [
+        "first_try_accuracy",
+        "replay_count",
+        "response_time",
+        "delayed_retention"
+      ]
+    },
+    {
+      "day": 22,
+      "chapter": "Where Is It?",
+      "cefr_band": "A2",
+      "focus": "prepositions and spatial comprehension",
+      "new_language_target_count": 20,
+      "review_ratio": 0.6,
+      "new_ratio": 0.25,
+      "challenge_ratio": 0.15,
+      "scenario_family": "home cooking",
+      "sample_spoken_orders": [
+        "The cup is under the bowl.",
+        "Put the banana next to the apple.",
+        "Find the plate behind the bread."
+      ],
+      "mastery_gate": [
+        "first_try_accuracy",
+        "replay_count",
+        "response_time",
+        "delayed_retention"
+      ]
+    },
+    {
+      "day": 23,
+      "chapter": "Where Is It?",
+      "cefr_band": "A2",
+      "focus": "prepositions and spatial comprehension",
+      "new_language_target_count": 20,
+      "review_ratio": 0.6,
+      "new_ratio": 0.25,
+      "challenge_ratio": 0.15,
+      "scenario_family": "home cooking",
+      "sample_spoken_orders": [
+        "Put the banana next to the apple.",
+        "Find the plate behind the bread.",
+        "The carrot is between the apple and the banana."
+      ],
+      "mastery_gate": [
+        "first_try_accuracy",
+        "replay_count",
+        "response_time",
+        "delayed_retention"
+      ]
+    },
+    {
+      "day": 24,
+      "chapter": "Where Is It?",
+      "cefr_band": "A2",
+      "focus": "prepositions and spatial comprehension",
+      "new_language_target_count": 20,
+      "review_ratio": 0.6,
+      "new_ratio": 0.25,
+      "challenge_ratio": 0.15,
+      "scenario_family": "home cooking",
+      "sample_spoken_orders": [
+        "Find the plate behind the bread.",
+        "The carrot is between the apple and the banana.",
+        "The bread is on the top shelf."
+      ],
+      "mastery_gate": [
+        "first_try_accuracy",
+        "replay_count",
+        "response_time",
+        "delayed_retention"
+      ]
+    },
+    {
+      "day": 25,
+      "chapter": "Make It For Me",
+      "cefr_band": "A2",
+      "focus": "verbs, crafting, sequences",
+      "new_language_target_count": 24,
+      "review_ratio": 0.6,
+      "new_ratio": 0.25,
+      "challenge_ratio": 0.15,
+      "scenario_family": "directions",
+      "sample_spoken_orders": [
+        "Wash the apple."
+      ],
+      "mastery_gate": [
+        "first_try_accuracy",
+        "replay_count",
+        "response_time",
+        "delayed_retention"
+      ]
+    },
+    {
+      "day": 26,
+      "chapter": "Make It For Me",
+      "cefr_band": "A2",
+      "focus": "verbs, crafting, sequences",
+      "new_language_target_count": 24,
+      "review_ratio": 0.6,
+      "new_ratio": 0.25,
+      "challenge_ratio": 0.15,
+      "scenario_family": "directions",
+      "sample_spoken_orders": [
+        "Wash the apple.",
+        "Slice the bread."
+      ],
+      "mastery_gate": [
+        "first_try_accuracy",
+        "replay_count",
+        "response_time",
+        "delayed_retention"
+      ]
+    },
+    {
+      "day": 27,
+      "chapter": "Make It For Me",
+      "cefr_band": "A2",
+      "focus": "verbs, crafting, sequences",
+      "new_language_target_count": 24,
+      "review_ratio": 0.6,
+      "new_ratio": 0.25,
+      "challenge_ratio": 0.15,
+      "scenario_family": "directions",
+      "sample_spoken_orders": [
+        "Wash the apple.",
+        "Slice the bread.",
+        "Fill the cup with water."
+      ],
+      "mastery_gate": [
+        "first_try_accuracy",
+        "replay_count",
+        "response_time",
+        "delayed_retention"
+      ]
+    },
+    {
+      "day": 28,
+      "chapter": "Make It For Me",
+      "cefr_band": "A2",
+      "focus": "verbs, crafting, sequences",
+      "new_language_target_count": 24,
+      "review_ratio": 0.6,
+      "new_ratio": 0.25,
+      "challenge_ratio": 0.15,
+      "scenario_family": "directions",
+      "sample_spoken_orders": [
+        "Slice the bread.",
+        "Fill the cup with water.",
+        "Toast the bread after you slice it."
+      ],
+      "mastery_gate": [
+        "first_try_accuracy",
+        "replay_count",
+        "response_time",
+        "delayed_retention"
+      ]
+    },
+    {
+      "day": 29,
+      "chapter": "Make It For Me",
+      "cefr_band": "A2",
+      "focus": "verbs, crafting, sequences",
+      "new_language_target_count": 24,
+      "review_ratio": 0.6,
+      "new_ratio": 0.25,
+      "challenge_ratio": 0.15,
+      "scenario_family": "directions",
+      "sample_spoken_orders": [
+        "Fill the cup with water.",
+        "Toast the bread after you slice it.",
+        "Wash the apple before you cut it."
+      ],
+      "mastery_gate": [
+        "first_try_accuracy",
+        "replay_count",
+        "response_time",
+        "delayed_retention"
+      ]
+    },
+    {
+      "day": 30,
+      "chapter": "Make It For Me",
+      "cefr_band": "A2",
+      "focus": "verbs, crafting, sequences",
+      "new_language_target_count": 24,
+      "review_ratio": 0.6,
+      "new_ratio": 0.25,
+      "challenge_ratio": 0.15,
+      "scenario_family": "directions",
+      "sample_spoken_orders": [
+        "Toast the bread after you slice it.",
+        "Wash the apple before you cut it.",
+        "Cook the soup."
+      ],
+      "mastery_gate": [
+        "first_try_accuracy",
+        "replay_count",
+        "response_time",
+        "delayed_retention"
+      ]
+    },
+    {
+      "day": 31,
+      "chapter": "Bazaar Conversations",
+      "cefr_band": "B1-bridge",
+      "focus": "connected speech, conditions, reasons, repair",
+      "new_language_target_count": 28,
+      "review_ratio": 0.6,
+      "new_ratio": 0.25,
+      "challenge_ratio": 0.15,
+      "scenario_family": "complaints/repair",
+      "sample_spoken_orders": [
+        "I need the cup that is under the blue bowl."
+      ],
+      "mastery_gate": [
+        "first_try_accuracy",
+        "replay_count",
+        "response_time",
+        "delayed_retention",
+        "new_voice_transfer"
+      ]
+    },
+    {
+      "day": 32,
+      "chapter": "Bazaar Conversations",
+      "cefr_band": "B1-bridge",
+      "focus": "connected speech, conditions, reasons, repair",
+      "new_language_target_count": 28,
+      "review_ratio": 0.6,
+      "new_ratio": 0.25,
+      "challenge_ratio": 0.15,
+      "scenario_family": "complaints/repair",
+      "sample_spoken_orders": [
+        "I need the cup that is under the blue bowl.",
+        "If there is no bread, I will take cheese instead."
+      ],
+      "mastery_gate": [
+        "first_try_accuracy",
+        "replay_count",
+        "response_time",
+        "delayed_retention",
+        "new_voice_transfer"
+      ]
+    },
+    {
+      "day": 33,
+      "chapter": "Bazaar Conversations",
+      "cefr_band": "B1-bridge",
+      "focus": "connected speech, conditions, reasons, repair",
+      "new_language_target_count": 28,
+      "review_ratio": 0.6,
+      "new_ratio": 0.25,
+      "challenge_ratio": 0.15,
+      "scenario_family": "complaints/repair",
+      "sample_spoken_orders": [
+        "I need the cup that is under the blue bowl.",
+        "If there is no bread, I will take cheese instead.",
+        "I do not want the tomato. I need cheese."
+      ],
+      "mastery_gate": [
+        "first_try_accuracy",
+        "replay_count",
+        "response_time",
+        "delayed_retention",
+        "new_voice_transfer"
+      ]
+    },
+    {
+      "day": 34,
+      "chapter": "Bazaar Conversations",
+      "cefr_band": "B1-bridge",
+      "focus": "connected speech, conditions, reasons, repair",
+      "new_language_target_count": 28,
+      "review_ratio": 0.6,
+      "new_ratio": 0.25,
+      "challenge_ratio": 0.15,
+      "scenario_family": "complaints/repair",
+      "sample_spoken_orders": [
+        "If there is no bread, I will take cheese instead.",
+        "I do not want the tomato. I need cheese.",
+        "Could you bring milk for the child and bread for her mother?"
+      ],
+      "mastery_gate": [
+        "first_try_accuracy",
+        "replay_count",
+        "response_time",
+        "delayed_retention",
+        "new_voice_transfer"
+      ]
+    },
+    {
+      "day": 35,
+      "chapter": "Bazaar Conversations",
+      "cefr_band": "B1-bridge",
+      "focus": "connected speech, conditions, reasons, repair",
+      "new_language_target_count": 28,
+      "review_ratio": 0.6,
+      "new_ratio": 0.25,
+      "challenge_ratio": 0.15,
+      "scenario_family": "complaints/repair",
+      "sample_spoken_orders": [
+        "I do not want the tomato. I need cheese.",
+        "Could you bring milk for the child and bread for her mother?",
+        "If the cup is dirty, wash it first."
+      ],
+      "mastery_gate": [
+        "first_try_accuracy",
+        "replay_count",
+        "response_time",
+        "delayed_retention",
+        "new_voice_transfer"
+      ]
+    },
+    {
+      "day": 36,
+      "chapter": "Bazaar Conversations",
+      "cefr_band": "B1-bridge",
+      "focus": "connected speech, conditions, reasons, repair",
+      "new_language_target_count": 28,
+      "review_ratio": 0.6,
+      "new_ratio": 0.25,
+      "challenge_ratio": 0.15,
+      "scenario_family": "complaints/repair",
+      "sample_spoken_orders": [
+        "Could you bring milk for the child and bread for her mother?",
+        "If the cup is dirty, wash it first.",
+        "Could you slice the bread before you toast it, then put it beside the soup?"
+      ],
+      "mastery_gate": [
+        "first_try_accuracy",
+        "replay_count",
+        "response_time",
+        "delayed_retention",
+        "new_voice_transfer"
+      ]
+    }
+  ],
+  "production_blockers": [
+    "large content authoring and validation volume",
+    "hundreds of recognizable sprites and item states",
+    "multi-step validators for placement, crafting, and errands",
+    "multiple voices and delayed-retention assessment",
+    "learner testing against external CEFR-aligned measures"
+  ]
+}
